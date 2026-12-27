@@ -20,7 +20,7 @@
 
 | Проект | Ссылки | Описание |
 |---|---|---|
-| [RoboStock](https://github.com/murpiano/robostock) | [Мой&nbsp;вклад](https://github.com/murpiano/robostock#мой-вклад) | Учебный командный проект ulbi TV: платформа управления складом. Мой вклад: авторизация, сессии и настройки аккаунта на фронтенде и бэкенде. |
+| [RoboStock](https://github.com/murpiano/robostock) | [Мой&nbsp;вклад](https://github.com/murpiano/robostock#мой-вклад) | Учебный командный проект Ulbi TV: платформа управления складом. Мой вклад: авторизация, сессии и настройки аккаунта на фронтенде и бэкенде. |
 | [Copycat](https://github.com/murpiano/copycat) | [Демонстрация](https://murpiano.github.io/copycat/) | Сохраняет историю буфера обмена с поиском: текст, изображения и ссылки на файлы. |
 | [RNS&#8209;Trim](https://github.com/murpiano/rns-trim) | [Демонстрация](https://murpiano.github.io/rns-trim/) | Записывает и анализирует измерения для калибровки радионавигационных систем. |
 | [My&nbsp;World](https://github.com/murpiano/my-world) | [Демонстрация](https://murpiano.github.io/my-world/) | Сохраняет фотографии и маршруты путешествий на интерактивном глобусе. |
