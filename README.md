@@ -18,12 +18,12 @@ Since 2020, I've worked with navigation and measurement systems. I developed sof
 
 | Project | Links | Description |
 |---|---|---|
-| [RoboStock](https://github.com/murpiano/robostock) | [My contribution](https://github.com/murpiano/robostock#мой-вклад) | Educational team project from ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. |
+| [RoboStock](https://github.com/murpiano/robostock) | [My&nbsp;contribution](https://github.com/murpiano/robostock#мой-вклад) | Educational team project from ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. |
 | [Copycat](https://github.com/murpiano/copycat) | [Demo](https://murpiano.github.io/copycat/) | Keeps clipboard history searchable and organised, with text, images and file references. |
-| [RNS-Trim](https://github.com/murpiano/rns-trim) | [Demo](https://murpiano.github.io/rns-trim/) | Records and analyses measurements for radio-navigation calibration. |
-| [My World](https://github.com/murpiano/my-world) | [Demo](https://murpiano.github.io/my-world/) | Keeps travel photographs and journeys on an interactive globe. |
-| [murpiano-dx](https://github.com/murpiano/murpiano-dx) | [Guide](https://github.com/murpiano/murpiano-dx#readme) | Organises development from project setup to release, with shared rules, styles and workflows for coding agents. |
-| [Agent Relay](https://github.com/murpiano/agent-relay) | [Marketplace](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) | Brings coding agents into VS Code and lets a built-in chat continue across agents with its conversation history and text context. |
+| [RNS&#8209;Trim](https://github.com/murpiano/rns-trim) | [Demo](https://murpiano.github.io/rns-trim/) | Records and analyses measurements for radio-navigation calibration. |
+| [My&nbsp;World](https://github.com/murpiano/my-world) | [Demo](https://murpiano.github.io/my-world/) | Keeps travel photographs and journeys on an interactive globe. |
+| [murpiano&#8209;dx](https://github.com/murpiano/murpiano-dx) | [Guide](https://github.com/murpiano/murpiano-dx#readme) | Organises development from project setup to release, with shared rules, styles and workflows for coding agents. |
+| [Agent&nbsp;Relay](https://github.com/murpiano/agent-relay) | [Marketplace](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) | Brings coding agents into VS Code and lets a built-in chat continue across agents with its conversation history and text context. |
 | [Kysaro](https://github.com/murpiano/kysaro) | [npm](https://www.npmjs.com/package/kysaro) | Checks branch names, commits and pull request messages against shared project rules. |
 
 <a href="https://github.com/murpiano"><img src="resources/murpiano-signature.gif" alt="Authored by murpiano" height="65"></a>
