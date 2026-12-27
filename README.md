@@ -26,6 +26,8 @@ Since 2020, I've worked with navigation and measurement systems. I developed sof
 | [Agent&nbsp;Relay](https://github.com/murpiano/agent-relay) | [Marketplace](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) | Brings coding agents into VS Code and lets a built-in chat continue across agents with its conversation history and text context. |
 | [Kysaro](https://github.com/murpiano/kysaro) | [npm](https://www.npmjs.com/package/kysaro) | Checks branch names, commits and pull request messages against shared project rules. |
 
-<h6 align="left">
+<h6></h6>
+
+<p align="left">
   <a href="https://github.com/murpiano/murpiano-brand#readme"><img src="resources/murpiano-signature.gif" alt="Authored by murpiano" height="65" align="middle"></a>
-</h6>
+</p>
