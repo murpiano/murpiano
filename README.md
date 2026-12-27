@@ -16,7 +16,7 @@ Since 2020, I've worked with navigation and measurement systems. I developed sof
 
 ## Projects
 
-| Project | Demo / Links | Description |
+| Project | Links | Description |
 |---|---|---|
 | [RoboStock](https://github.com/murpiano/robostock) | [My contribution](https://github.com/murpiano/robostock#мой-вклад) | Educational team project from ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. |
 | [Copycat](https://github.com/murpiano/copycat) | [Demo](https://murpiano.github.io/copycat/) | Keeps clipboard history searchable and organised, with text, images and file references. |
