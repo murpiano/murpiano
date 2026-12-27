@@ -4,8 +4,6 @@ I'm Bogdan Trotsenko, a fullstack developer. I completed frontend development tr
 
 Since 2020, I've worked with navigation and measurement systems. I independently developed software to automate radio-navigation calibration, from connecting instruments and collecting data to processing measurements. This work earned me a departmental award.
 
-Under the name murpiano, I build and publish desktop applications, developer tools and automation software.
-
 ## Stack
 
 | Area | Technologies and practice |
