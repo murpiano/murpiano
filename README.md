@@ -1,56 +1,33 @@
-## Bogdan Trotsenko
+<h1>murpiano&emsp;<a href="https://github.com/murpiano"><img src="resources/murpiano-signature.gif" alt="Authored by murpiano" height="65" align="middle"></a></h1>
 
-Engineer and frontend developer. Saint Petersburg.
+I'm Bogdan Trotsenko, a fullstack developer with an engineering background. I trained in frontend development at HTML Academy and build web applications with TypeScript, React and Next.js on the frontend, and NestJS, Prisma and PostgreSQL on the backend. In RoboStock, an educational team project from ulbi TV, I implemented authentication, session management and account settings across the frontend and backend. These contributions were reviewed and merged into the team repository.
 
-I take on hard problems and finish them, including the ones other people put
-down. I like optimising processes and building tools that are actually
-convenient to work with.
+Since 2020, I've worked with navigation and measurement systems. I developed software that automated radio-navigation calibration and earned a departmental award for improving the process. Alongside team development, I build and publish desktop applications and developer tools.
 
-My day job is satellite and radio navigation: calibrating navigation systems,
-running measurements, assessing accuracy, and running the department's work on
-that. In 2025 I automated one part of it. The calibration and accuracy estimate
-used to be 30 reports an hour worked through by hand; the program I wrote does
-3,600 an hour, drops outliers, filters noise and draws the chart, with no
-operator in the loop. It is in use at the company for the tasks it covers.
+## Stack
 
-I have been writing TypeScript and React since 2024 — a year of courses at HTML
-Academy, then a four-month internship. Ten projects are public here. Five more
-are closed under NDA: three from the internship, two from my day job.
-
-Every repository says plainly what it is. My own work is my own; training
-projects are marked as training, with the course, the dates, and what came with
-the task.
-
-### Things I built
-
-| | |
+| Area | Technologies and practice |
 |---|---|
-| **[my-world](https://github.com/murpiano/my-world)** · [live](https://murpiano.github.io/my-world/) | A living archive of your travel history on an interactive night globe. Trips by date and place, albums that open where you were, a timeline of every year. |
-| **[kysaro](https://github.com/murpiano/kysaro)** · [npm](https://www.npmjs.com/package/kysaro) | A strict commit message linter. Rules in JSON with schemas, so your editor autocompletes them. One package, one `commit-msg` hook, a report with line numbers and a suggested header. |
-| **[murpiano-server](https://github.com/murpiano/murpiano-server)** · [live API](https://murpiano-server.onrender.com) | A small backend several of my frontends share. Drop in JSON files, get a REST API: json-server with Express routers on top. |
+| Frontend | JavaScript, TypeScript, React, Next.js, HTML, CSS/SCSS, responsive layouts |
+| State, forms and APIs | Redux Toolkit, Zustand, TanStack Query, React Hook Form, REST API |
+| Backend – RoboStock | NestJS, Prisma, PostgreSQL; authentication, sessions and account management |
+| Desktop – own projects | Electron, SQLite, integration with operating-system features |
+| Testing and collaboration | Vitest, Git, pull requests, code review, GitHub Actions |
+| Interface design | Figma, Penpot |
+| Engineering and automation | Navigation measurements, instrument data processing, RS-232/RS-422, technical specifications |
 
-### Training projects
+## Projects
 
-[`_camera`](https://github.com/murpiano/_camera) — graduation project of the HTML Academy accelerator, 2025 ·
-[`_six-cities`](https://github.com/murpiano/_six-cities) ·
-[`_escape-room`](https://github.com/murpiano/_escape-room) ·
-[`_big-trip`](https://github.com/murpiano/_big-trip) ·
-[`_kekstagram`](https://github.com/murpiano/_kekstagram) ·
-[`_foodieland`](https://github.com/murpiano/_foodieland) ·
-[`_future-tech`](https://github.com/murpiano/_future-tech)
+| Project | What it does | Try it |
+|---|---|---|
+| [RoboStock](https://github.com/murpiano/robostock) | Educational team project from ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. | [My contribution](https://github.com/murpiano/robostock#мой-вклад) |
+| [Copycat](https://github.com/murpiano/copycat) | Keeps clipboard history searchable and organised, with text, images and file references. | [Demo](https://murpiano.github.io/copycat/) |
+| [RNS-Trim](https://github.com/murpiano/rns-trim) | Records and analyses measurements for radio-navigation calibration. | [Demo](https://murpiano.github.io/rns-trim/) |
+| [My World](https://github.com/murpiano/my-world) | Keeps travel photographs and journeys on an interactive globe. | [Demo](https://murpiano.github.io/my-world/) |
+| [murpiano-dx](https://github.com/murpiano/murpiano-dx) | Organises development from project setup to release, with shared rules, styles and workflows for coding agents. | [Guide](https://github.com/murpiano/murpiano-dx#readme) |
+| [Agent Relay](https://github.com/murpiano/agent-relay) | Brings coding agents into VS Code and lets a built-in chat continue across agents with its conversation history and text context. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) |
+| [Kysaro](https://github.com/murpiano/kysaro) | Checks branch names, commits and pull request messages against shared project rules. | [npm](https://www.npmjs.com/package/kysaro) |
 
-### Closed work
+## murpiano – my personal brand for code and piano
 
-Five more projects are under NDA and cannot be shown: three services built
-during the internship (booking, property search, travel companions — Next.js,
-TypeScript, Zustand, TanStack Query) and two from my day job.
-
-### Stack
-
-TypeScript · React · Next.js · Redux Toolkit · Zustand · TanStack Query ·
-SCSS · Vite · Webpack · Vitest · Jest · Testing Library · Node.js · Express ·
-GitHub Actions
-
-### Reach me
-
-[Telegram](https://t.me/murpiano) · murpiano@proton.me
+<a href="https://github.com/murpiano/murpiano-brand"><img src="resources/murpiano-logo.png" alt="murpiano – music & code" width="280"></a>
