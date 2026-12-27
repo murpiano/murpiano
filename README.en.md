@@ -20,7 +20,7 @@ Since 2020, I've worked with navigation and measurement systems. I independently
 
 | Project | Links | Description |
 |---|---|---|
-| [RoboStock](https://github.com/murpiano/robostock) | [My&nbsp;contribution](https://github.com/murpiano/robostock#мой-вклад) | Educational team project from ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. |
+| [RoboStock](https://github.com/murpiano/robostock) | [My&nbsp;contribution](https://github.com/murpiano/robostock#мой-вклад) | Educational team project from Ulbi TV: a warehouse management platform. My contribution: authentication, sessions and account settings across frontend and backend. |
 | [Copycat](https://github.com/murpiano/copycat) | [Demo](https://murpiano.github.io/copycat/) | Keeps clipboard history searchable and organised, with text, images and file references. |
 | [RNS&#8209;Trim](https://github.com/murpiano/rns-trim) | [Demo](https://murpiano.github.io/rns-trim/) | Records and analyses measurements for radio-navigation calibration. |
 | [My&nbsp;World](https://github.com/murpiano/my-world) | [Demo](https://murpiano.github.io/my-world/) | Keeps travel photographs and journeys on an interactive globe. |
