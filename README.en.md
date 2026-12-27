@@ -1,8 +1,10 @@
 [Русский](README.md)&emsp;English
 
-I'm Bogdan Trotsenko, a fullstack developer with an engineering background. I trained in frontend development at HTML Academy and build web applications with TypeScript, React and Next.js on the frontend, and NestJS, Prisma and PostgreSQL on the backend. In RoboStock, an educational team project from ulbi TV, I implemented authentication, session management and account settings across the frontend and backend. These contributions were reviewed and merged into the team repository.
+I'm Bogdan Trotsenko, a fullstack developer. I completed frontend development training at HTML Academy. In a team project, I work on both the frontend and backend, building interfaces, APIs and application logic.
 
-Since 2020, I've worked with navigation and measurement systems. I developed software that automated radio-navigation calibration and earned a departmental award for improving the process. Alongside team development, I build and publish desktop applications and developer tools.
+Since 2020, I've worked with navigation and measurement systems. I independently developed software to automate radio-navigation calibration, from connecting instruments and collecting data to processing measurements. This work earned me a departmental award.
+
+Under the name murpiano, I build and publish desktop applications, developer tools and automation software.
 
 ## Stack
 
