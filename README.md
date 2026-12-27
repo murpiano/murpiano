@@ -1,5 +1,3 @@
-<h1>murpiano&emsp;<a href="https://github.com/murpiano"><img src="resources/murpiano-signature.gif" alt="Authored by murpiano" height="65" align="middle"></a></h1>
-
 I'm Bogdan Trotsenko, a fullstack developer with an engineering background. I trained in frontend development at HTML Academy and build web applications with TypeScript, React and Next.js on the frontend, and NestJS, Prisma and PostgreSQL on the backend. In RoboStock, an educational team project from ulbi TV, I implemented authentication, session management and account settings across the frontend and backend. These contributions were reviewed and merged into the team repository.
 
 Since 2020, I've worked with navigation and measurement systems. I developed software that automated radio-navigation calibration and earned a departmental award for improving the process. Alongside team development, I build and publish desktop applications and developer tools.
@@ -28,6 +26,4 @@ Since 2020, I've worked with navigation and measurement systems. I developed sof
 | [Agent Relay](https://github.com/murpiano/agent-relay) | Brings coding agents into VS Code and lets a built-in chat continue across agents with its conversation history and text context. | [Marketplace](https://marketplace.visualstudio.com/items?itemName=murpiano.codex-claude-ui) |
 | [Kysaro](https://github.com/murpiano/kysaro) | Checks branch names, commits and pull request messages against shared project rules. | [npm](https://www.npmjs.com/package/kysaro) |
 
-## murpiano – my personal brand for code and piano
-
-<a href="https://github.com/murpiano/murpiano-brand"><img src="resources/murpiano-logo.png" alt="murpiano – music & code" width="280"></a>
+<a href="https://github.com/murpiano"><img src="resources/murpiano-signature.gif" alt="Authored by murpiano" height="65"></a>
